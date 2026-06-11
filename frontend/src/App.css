@@ -1,0 +1,91 @@
+.job-board {
+  padding: 40px 20px;
+  background: var(--background);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  @media (max-width: 1024px) {
+    gap: 24px;
+  }
+}
+
+.hero {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+}
+
+.left {
+  flex: 1;
+
+  h1 {
+    font-size: 36px;
+    margin-bottom: 16px;
+  }
+
+  p {
+    font-size: 18px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+  }
+
+  button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    background-color: var(--accent);
+    color: white;
+    cursor: pointer;
+
+    &:hover {
+      background-color: var(--accent-hover);
+    }
+  }
+}
+.right {
+  flex: 1;
+
+  img {
+    width: 40px;
+    height: auto;
+    border-radius: 10px;
+  }
+}
+.jobs-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.job-item {
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background-color: var(--card-bg);
+  box-shadow: var(--shadow);
+}
+.job-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.job-description {
+  font-size: 16px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}

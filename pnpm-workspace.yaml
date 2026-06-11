@@ -1,0 +1,9 @@
+packages:
+  - "frontend" # Add the exact folder name or glob pattern where your frontend lives
+  - "backend" # Add the exact folder name or glob pattern where your backend lives
+allowBuilds:
+  bcrypt: true
+  core-js: true
+minimumReleaseAgeExclude:
+  - prettier@3.8.4
+  - '@types/node@25.9.3'

@@ -1,0 +1,8 @@
+allowBuilds:
+  bcrypt: true
+  core-js: true
+  esbuild: set this to true or false
+  husky: set this to true or false
+minimumReleaseAgeExclude:
+  - prettier@3.8.4
+  - '@types/node@25.9.3'
